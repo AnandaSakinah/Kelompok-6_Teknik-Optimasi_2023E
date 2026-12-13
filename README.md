@@ -109,22 +109,20 @@ Sequencing dengan tiga if/else mendekati hasil optimasi penuh pada winter dan su
 
 ### Google Colab
 
-1. Unggah notebook ke Colab, atau buka lewat tautan: `<tautan Colab>`.
+1. Unggah notebook ke Cola`.
 2. Jalankan semua sel secara berurutan. Data diunduh otomatis dari repositori penulis.
 
 ### Lokal
 
 ```bash
-git clone <url-repositori-ini>
-cd <nama-folder>
+git clone <(https://github.com/AnandaSakinah/Kelompok-6_Teknik-Optimasi_2023E.git)>
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install numpy pandas scipy matplotlib openpyxl jupyter
 jupyter notebook Teknik_Optimasi_UAS_Kelompok_6_revisi.ipynb
 ```
 
-Kebutuhan: Python 3.9 atau lebih baru dan SciPy 1.9 atau lebih baru (untuk `scipy.optimize.milp`). Validasi 9 kombinasi memerlukan sekitar 1–3 menit, sedangkan sel MPC jauh lebih lama karena menyelesaikan ratusan MILP. Kurangi `SEEDS` di sel tersebut jika perlu.
-
+Kebutuhan: Python 3.9 atau lebih baru dan SciPy 1.9 atau lebih baru (untuk `scipy.optimize.milp`). 
 ## Struktur Repositori
 
 ```
@@ -140,7 +138,6 @@ Kebutuhan: Python 3.9 atau lebih baru dan SciPy 1.9 atau lebih baru (untuk `scip
 
 - Artikel dan metode dari Theisinger, Frank, dan Weigold (Energies, 2024, akses terbuka, CC BY).
 - Data masukan (`MDPI_data_Industry_*.xlsx`) dan `results.txt` diunduh dari repositori penulis asli dan bukan milik repositori ini.
-- Lisensi kode dalam repositori ini: `<isi, misalnya MIT>`.
 
 ## Sitasi
 
