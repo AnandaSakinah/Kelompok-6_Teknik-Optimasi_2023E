@@ -94,7 +94,8 @@ Sequencing dengan tiga if/else mendekati hasil optimasi penuh pada winter dan su
 - **Sensitivitas solver:** pengaruh `mip_gap` terhadap biaya, gap tercapai, jumlah node, dan waktu komputasi.
 - **Titik impas harga:** CHP lebih murah daripada HP jika `p_el > p_gas / (η_el + η_th / COP)`.
 - **Sensitivitas parametrik (spring):** harga gas, harga listrik, kapasitas tangki, dan faktor koreksi COP, dibandingkan antar strategi.
-- **MPC rolling horizon:** `<isi hasil setelah sel MPC dijalankan ulang>`
+- **MPC rolling horizon:** Biaya operasional €1.293,53 (N=24, tanpa noise, selisih +22,90% vs flex) dan €1.292,64 (N=48, tanpa noise, selisih +22,82% vs flex). Dengan noise 0.1 (N=24, rata-rata 3 seed), biaya meningkat menjadi €1.358,82 + €18,94 (+29,11% vs flex).
+
 
 ## Catatan dan Keterbatasan
 
@@ -127,9 +128,9 @@ Kebutuhan: Python 3.9 atau lebih baru dan SciPy 1.9 atau lebih baru (untuk `scip
 
 ```
 .
-├── Teknik_Optimasi_UAS_Kelompok_6_revisi.ipynb   # kode utama
-├── laporan/                                      # <isi: nama file laporan>
-├── salindia/                                     # <isi: nama file salindia>
+├── Kelompok 6_UAS_Teknik Optimasi   # kode utama
+├── laporan/                                      
+├── salindia/                                    
 ├── data_mdpi/                                    # dibuat otomatis saat notebook dijalankan
 └── README.md
 ```
