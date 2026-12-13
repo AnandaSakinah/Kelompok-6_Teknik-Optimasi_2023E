@@ -104,7 +104,7 @@ Sequencing dengan tiga if/else mendekati hasil optimasi penuh pada winter dan su
 3. **Tangki dingin.** Opsi `cool_storage_bug=True` (default untuk validasi) mereplikasi kode penulis, yaitu tangki dingin tanpa neraca antarjam. Artikel menyatakan tangki dingin dimodelkan seperti tangki panas, yang sesuai dengan `cool_storage_bug=False`. MPC dan perbandingannya memakai `False`.
 4. **Override tangki.** Baseline summer di `results.txt` hanya bisa direplikasi dengan tangki 1000 kWh, sehingga validasi memakai `E_MAX_OVERRIDE`.
 5. **Batas waktu solver** memakai waktu nyata (wall-clock), jadi hasil konvergensi dan titik dengan gap lebih dari 1% dapat berbeda antar mesin.
-6. MPC di artikel kemungkinan setara dengan flex (horizon penuh). `run_mpc` di sini adalah tambahan rolling horizon, sehingga tidak langsung sebanding dengan kolom MPC pada Tabel 3 artikel.
+6.`run_mpc` di sini adalah tambahan rolling horizon, sehingga tidak langsung sebanding dengan kolom MPC pada Tabel 3 artikel.
 
 ## Cara Menjalankan
 
